@@ -34,7 +34,10 @@ function updateIndexState() {
 function updateStatus() {
   const frame = exhibitionFrames[current];
   if (!frame) return;
-  if (currentLabel) currentLabel.textContent = String(current + 1).padStart(2, '0');
+  if (currentLabel) {
+    currentLabel.textContent = String(current + 1).padStart(2, '0');
+    currentLabel.parentElement?.style.setProperty('--frame-progress', String((current + 1) / exhibitionFrames.length));
+  }
   if (frameStatus) frameStatus.textContent = `Frame ${current + 1} of ${exhibitionFrames.length}: ${titleFor(frame)}`;
   setChromeTone(frame);
   updateIndexState();
