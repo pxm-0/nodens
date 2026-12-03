@@ -412,7 +412,7 @@
   .exhibition-shell .practice-contact-title { font-size: clamp(3.15rem, 15vw, 4.35rem); }
   .exhibition-shell .practice-heading { font-size: clamp(2.3rem, 10.5vw, 3rem); }
 
-  .practice-pitch { padding-bottom: 0; }
+  .practice-pitch { padding-top: .6rem; padding-bottom: 0; }
   .practice-lede,
   .practice-shape p,
   .practice-case dd,
