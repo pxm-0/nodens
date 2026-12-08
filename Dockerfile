@@ -4,7 +4,7 @@ RUN npm install --global npm@11.12.1
 COPY package*.json ./
 RUN npm ci
 ARG PUBLIC_SITE_URL=https://nodens.dev
-ARG PUBLIC_CONTACT_EMAIL=dustin@nodens.dev
+ARG PUBLIC_CONTACT_EMAIL=work@nodens.dev
 ARG PUBLIC_GITHUB_URL=https://github.com/pxm-0
 ARG PUBLIC_BOOKING_URL=
 ENV PUBLIC_SITE_URL=$PUBLIC_SITE_URL \

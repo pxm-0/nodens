@@ -28,14 +28,14 @@ test('the landing opens on the offer and its action', async ({ page }) => {
   const actions = page.locator('a.practice-action');
   await expect(actions).toHaveCount(2);
   for (const action of await actions.all()) {
-    await expect(action).toHaveAttribute('href', 'mailto:dustin@nodens.dev');
+    await expect(action).toHaveAttribute('href', 'mailto:work@nodens.dev');
   }
   await expect(page.getByRole('link', { name: /start a conversation/i })).toBeInViewport();
 
   // The address itself is on the first frame too, for visitors whose mail link opens nothing.
-  const address = activeFrame(page).getByRole('link', { name: 'dustin@nodens.dev' });
+  const address = activeFrame(page).getByRole('link', { name: 'work@nodens.dev' });
   await expect(address).toBeInViewport();
-  await expect(address).toHaveAttribute('href', 'mailto:dustin@nodens.dev');
+  await expect(address).toHaveAttribute('href', 'mailto:work@nodens.dev');
 });
 
 test('the landing moves frame by frame, like the exhibition', async ({ page }) => {
