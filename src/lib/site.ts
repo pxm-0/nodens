@@ -10,7 +10,7 @@ export function canonicalUrl(pathname: string) {
 
 export const socialImageUrl = canonicalUrl('/social-card.png');
 
-export const contactEmail: string = import.meta.env.PUBLIC_CONTACT_EMAIL ?? 'dustin@nodens.dev';
+export const contactEmail: string = import.meta.env.PUBLIC_CONTACT_EMAIL ?? 'work@nodens.dev';
 
 function bookingUrl(value: string | undefined) {
   if (!value) return undefined;
