@@ -9,7 +9,7 @@ featureRank: 1
 recordState: maintenance
 summary: Concept-centric memory architecture for evidence-bound claims, contradictions, revisions, and spatial retrieval.
 problem: Note systems preserve where a thought was stored and lose what the thought later became.
-caveat: Core development is active. Authentication, deployment readiness, and production hardening are not complete.
+caveat: Core development is active. It runs as a single-user stack; public access and production hardening are not complete.
 stack:
   - TypeScript
   - Python
@@ -28,7 +28,7 @@ Its working model separates observations, claims, concepts, revisions, contradic
 
 Phase IV focuses on the planetary retrieval layer and the systems required to move between concepts rather than files.
 
-The current state should not be mistaken for production readiness. The core architecture is being built, while authentication, deployment, operational hardening, and reliable public access remain later work.
+The planetarium is built and now refreshes itself when its projection goes stale. This should not be mistaken for production readiness: operational hardening and reliable public access remain later work.
 
 ## Intended shape
 

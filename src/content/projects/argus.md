@@ -2,18 +2,19 @@
 title: Argus
 subtitle: A private control plane for owned systems.
 status: active
-phase: P0
+phase: Running production
 year: 2026–
-stageLabel: Active / P0
+stageLabel: Active / In production
 featureRank: 2
 recordState: maintenance
 summary: Private, Git-tracked control plane for workload inventory, trust boundaries, guarded operations, and health across Oreo Cloud.
 problem: "Owned systems are hard to read: what runs, where it runs, and which boundaries govern it."
 caveat: The public portfolio describes the architecture; operational surfaces remain private by design.
 stack:
-  - TypeScript
-  - GitHub Actions
+  - Python
   - Docker
+  - GitHub Actions
+  - Cloudflare Tunnel
   - Observability
 links:
   - kind: portfolio
