@@ -18,7 +18,7 @@ stack:
   - Observability
 links:
   - kind: portfolio
-    href: https://pxm-0.github.io/argus/
+    href: https://argus.nodens.dev/
   - kind: source
     href: https://github.com/pxm-0/argus
 ---
