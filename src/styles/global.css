@@ -437,6 +437,7 @@ img, svg { max-width: 100%; }
 .prose pre { max-width: 100%; overflow: auto; background: var(--ink); color: #d8ddd7; padding: 1.2rem; font: .8rem/1.7 var(--mono); }
 .prose code { font-family: var(--mono); }
 .prose img { width: 100%; margin-block: 2.5rem; }
+.prose iframe { border: 0; border-radius: 12px; }
 
 .formal-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 7vw; padding: 6vh 0; }
 .formal-grid h1 { margin: 0; font: 400 clamp(4rem, 8vw, 8rem)/.9 var(--serif); letter-spacing: -.05em; }
